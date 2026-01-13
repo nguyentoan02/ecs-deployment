@@ -1,0 +1,10 @@
+project_name       = "your-project-name"
+environment        = "prod"
+vpc_cidr           = "10.0.0.0/16"
+db_name            = "your_db_name"
+db_user            = "db_admin"
+db_pass            = "REPLACE_ME" 
+container_port     = 3200
+domain_name        = "example.com"
+secret_arn         = "arn:aws:secretsmanager:..."
+execution_role_arn = "arn:aws:iam::..."
